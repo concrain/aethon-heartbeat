@@ -2,7 +2,6 @@ import pytest
 
 from aethon.heartbeat import HeartbeatLoop, HeartbeatResult
 
-
 # ---------------------------------------------------------------------------
 # Concrete test implementation
 # ---------------------------------------------------------------------------
