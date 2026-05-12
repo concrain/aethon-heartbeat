@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "aethon-heartbeat"
 version = "1.0.2"
 description = "Aethon heartbeat — HeartbeatLoop ABC, zero-dependency state reconciler (ADR-033)"
-requires-python = ">=3.13"
+requires-python = "==3.13.*"
 dependencies = []
 
 [tool.setuptools.packages.find]
