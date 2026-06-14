@@ -8,15 +8,18 @@ python = "3.13.*"
 
 [pypi-dependencies]
 aethon-heartbeat = { path = ".", editable = true }
+
+[tasks]
+test = "pytest tests/ -v"
+lint = "ruff check src tests"
+typecheck = "pyright src"
+
+[feature.dev.pypi-dependencies]
 pytest = "==9.0.3"
 pytest-asyncio = "==1.3.0"
 pytest-timeout = "==2.4.0"
 ruff = "==0.15.12"
-black = "==26.3.1"
 pyright = "==1.1.409"
 
-[tasks]
-test = "pytest"
-lint = "ruff check src tests && black --check src tests"
-fmt = "black src tests && ruff check --fix src tests"
-typecheck = "pyright src"
+[environments]
+default = { features = ["dev"], solve-group = "default" }
