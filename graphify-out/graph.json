@@ -144,7 +144,7 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L81",
       "id": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items",
-      "community": 9,
+      "community": 10,
       "norm_label": "test_run_once_error_continues_remaining_items()"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L143",
       "id": "unit_test_heartbeat_loop_test_no_external_deps",
-      "community": 10,
+      "community": 9,
       "norm_label": "test_no_external_deps()"
     },
     {
@@ -207,7 +207,7 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L82",
       "id": "unit_test_heartbeat_loop_rationale_82",
-      "community": 9,
+      "community": 10,
       "norm_label": "an error on one item must not block processing of subsequent items."
     },
     {
@@ -216,7 +216,7 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L144",
       "id": "unit_test_heartbeat_loop_rationale_144",
-      "community": 10,
+      "community": 9,
       "norm_label": "heartbeatloop must import cleanly with zero third-party packages."
     },
     {
@@ -650,9 +650,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_trackingloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop"
     },
     {
       "relation": "contains",
@@ -660,9 +660,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_errorloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_errorloop"
     },
     {
       "relation": "contains",
@@ -670,9 +670,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items"
     },
     {
       "relation": "contains",
@@ -680,9 +680,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop"
     },
     {
       "relation": "contains",
@@ -690,9 +690,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_empty_items",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_empty_items"
     },
     {
       "relation": "contains",
@@ -700,9 +700,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_error_counted_not_raised",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_error_counted_not_raised"
     },
     {
       "relation": "contains",
@@ -710,9 +710,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L81",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items"
     },
     {
       "relation": "contains",
@@ -720,9 +720,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_sync_returns_result",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_sync_returns_result"
     },
     {
       "relation": "contains",
@@ -730,9 +730,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L124",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_heartbeat_result_defaults",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_heartbeat_result_defaults"
     },
     {
       "relation": "contains",
@@ -740,9 +740,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L131",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_heartbeat_result_fields",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_heartbeat_result_fields"
     },
     {
       "relation": "contains",
@@ -750,9 +750,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L143",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_no_external_deps",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_no_external_deps"
     },
     {
       "relation": "method",
@@ -760,9 +760,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_trackingloop",
-      "target": "unit_test_heartbeat_loop_trackingloop_init",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop_init"
     },
     {
       "relation": "method",
@@ -770,9 +770,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_trackingloop",
-      "target": "unit_test_heartbeat_loop_trackingloop_fetch_items",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop_fetch_items"
     },
     {
       "relation": "method",
@@ -780,9 +780,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_trackingloop",
-      "target": "unit_test_heartbeat_loop_trackingloop_is_done",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop_is_done"
     },
     {
       "relation": "method",
@@ -790,9 +790,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_trackingloop",
-      "target": "unit_test_heartbeat_loop_trackingloop_take_action",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop_take_action"
     },
     {
       "relation": "method",
@@ -800,9 +800,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_trackingloop",
-      "target": "unit_test_heartbeat_loop_trackingloop_on_error",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop_on_error"
     },
     {
       "relation": "inherits",
@@ -810,9 +810,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_errorloop",
-      "target": "unit_test_heartbeat_loop_trackingloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop"
     },
     {
       "relation": "calls",
@@ -821,9 +821,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L46",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items",
-      "target": "unit_test_heartbeat_loop_trackingloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop"
     },
     {
       "relation": "calls",
@@ -832,9 +832,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop",
-      "target": "unit_test_heartbeat_loop_trackingloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop"
     },
     {
       "relation": "calls",
@@ -843,9 +843,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_test_run_once_empty_items",
-      "target": "unit_test_heartbeat_loop_trackingloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop"
     },
     {
       "relation": "calls",
@@ -854,9 +854,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L112",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_test_run_once_sync_returns_result",
-      "target": "unit_test_heartbeat_loop_trackingloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop"
     },
     {
       "relation": "rationale_for",
@@ -864,9 +864,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_rationale_11",
-      "target": "unit_test_heartbeat_loop_trackingloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop"
     },
     {
       "relation": "method",
@@ -874,9 +874,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_errorloop",
-      "target": "unit_test_heartbeat_loop_errorloop_take_action",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_errorloop_take_action"
     },
     {
       "relation": "calls",
@@ -885,9 +885,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_test_run_once_error_counted_not_raised",
-      "target": "unit_test_heartbeat_loop_errorloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_errorloop"
     },
     {
       "relation": "rationale_for",
@@ -895,9 +895,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_rationale_33",
-      "target": "unit_test_heartbeat_loop_errorloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_errorloop"
     },
     {
       "relation": "rationale_for",
@@ -905,9 +905,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L82",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_rationale_82",
-      "target": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items"
     },
     {
       "relation": "calls",
@@ -937,9 +937,9 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L144",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "unit_test_heartbeat_loop_rationale_144",
-      "target": "unit_test_heartbeat_loop_test_no_external_deps",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_no_external_deps"
     },
     {
       "relation": "imports_from",
@@ -948,9 +948,9 @@
       "source_file": "src/aethon/heartbeat/__init__.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_heartbeat_init_py",
-      "target": "src_aethon_heartbeat_loop_py",
-      "confidence_score": 1.0
+      "target": "src_aethon_heartbeat_loop_py"
     },
     {
       "relation": "imports_from",
@@ -959,9 +959,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_heartbeat_loop_py",
-      "target": "abc",
-      "confidence_score": 1.0
+      "target": "abc"
     },
     {
       "relation": "contains",
@@ -969,9 +969,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_heartbeatresult",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatresult"
     },
     {
       "relation": "contains",
@@ -979,9 +979,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_heartbeatloop",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop"
     },
     {
       "relation": "contains",
@@ -989,9 +989,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_fetch_items",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_fetch_items"
     },
     {
       "relation": "contains",
@@ -999,9 +999,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_is_done",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_is_done"
     },
     {
       "relation": "contains",
@@ -1009,9 +1009,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_take_action",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_take_action"
     },
     {
       "relation": "calls",
@@ -1020,9 +1020,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop_run_once",
-      "target": "heartbeat_loop_heartbeatresult",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatresult"
     },
     {
       "relation": "rationale_for",
@@ -1030,9 +1030,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_rationale_14",
-      "target": "heartbeat_loop_heartbeatresult",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatresult"
     },
     {
       "relation": "inherits",
@@ -1040,9 +1040,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop",
-      "target": "abc",
-      "confidence_score": 1.0
+      "target": "abc"
     },
     {
       "relation": "method",
@@ -1050,9 +1050,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop",
-      "target": "heartbeat_loop_heartbeatloop_run_once",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run_once"
     },
     {
       "relation": "method",
@@ -1060,9 +1060,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop",
-      "target": "heartbeat_loop_heartbeatloop_run_once_sync",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run_once_sync"
     },
     {
       "relation": "method",
@@ -1070,9 +1070,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop",
-      "target": "heartbeat_loop_heartbeatloop_run",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run"
     },
     {
       "relation": "method",
@@ -1080,9 +1080,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L83",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop",
-      "target": "heartbeat_loop_heartbeatloop_on_error",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_on_error"
     },
     {
       "relation": "rationale_for",
@@ -1090,9 +1090,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_rationale_25",
-      "target": "heartbeat_loop_heartbeatloop",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop"
     },
     {
       "relation": "calls",
@@ -1101,9 +1101,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L61",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop_run_once",
-      "target": "heartbeat_loop_fetch_items",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_fetch_items"
     },
     {
       "relation": "calls",
@@ -1112,9 +1112,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop_run_once",
-      "target": "heartbeat_loop_is_done",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_is_done"
     },
     {
       "relation": "calls",
@@ -1123,9 +1123,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L66",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop_run_once",
-      "target": "heartbeat_loop_take_action",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_take_action"
     },
     {
       "relation": "calls",
@@ -1134,9 +1134,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop_run_once",
-      "target": "heartbeat_loop_heartbeatloop_on_error",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_on_error"
     },
     {
       "relation": "calls",
@@ -1145,9 +1145,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop_run_once_sync",
-      "target": "heartbeat_loop_heartbeatloop_run_once",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run_once"
     },
     {
       "relation": "calls",
@@ -1156,9 +1156,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop_run",
-      "target": "heartbeat_loop_heartbeatloop_run_once",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run_once"
     },
     {
       "relation": "rationale_for",
@@ -1166,9 +1166,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_rationale_59",
-      "target": "heartbeat_loop_heartbeatloop_run_once",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run_once"
     },
     {
       "relation": "calls",
@@ -1177,9 +1177,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_heartbeatloop_run_once_sync",
-      "target": "heartbeat_loop_heartbeatloop_run",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run"
     },
     {
       "relation": "rationale_for",
@@ -1187,9 +1187,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L74",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_rationale_74",
-      "target": "heartbeat_loop_heartbeatloop_run_once_sync",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run_once_sync"
     },
     {
       "relation": "rationale_for",
@@ -1197,9 +1197,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_rationale_78",
-      "target": "heartbeat_loop_heartbeatloop_run",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_run"
     },
     {
       "relation": "rationale_for",
@@ -1207,9 +1207,9 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L84",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_loop_rationale_84",
-      "target": "heartbeat_loop_heartbeatloop_on_error",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop_on_error"
     },
     {
       "relation": "contains",
@@ -1217,9 +1217,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "changelog_md",
-      "target": "heartbeat_changelog_changelog",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_changelog"
     },
     {
       "relation": "contains",
@@ -1227,9 +1227,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_changelog",
-      "target": "heartbeat_changelog_1_0_3_2026_05_10",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_1_0_3_2026_05_10"
     },
     {
       "relation": "contains",
@@ -1237,9 +1237,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_changelog",
-      "target": "heartbeat_changelog_1_0_2_2026_04_16",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_1_0_2_2026_04_16"
     },
     {
       "relation": "contains",
@@ -1247,9 +1247,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_changelog",
-      "target": "heartbeat_changelog_1_0_1_2026_04_10",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_1_0_1_2026_04_10"
     },
     {
       "relation": "contains",
@@ -1257,9 +1257,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_changelog",
-      "target": "heartbeat_changelog_1_0_0_2026_03_15",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_1_0_0_2026_03_15"
     },
     {
       "relation": "contains",
@@ -1267,9 +1267,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_1_0_3_2026_05_10",
-      "target": "heartbeat_changelog_changed",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_changed"
     },
     {
       "relation": "contains",
@@ -1277,9 +1277,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_1_0_2_2026_04_16",
-      "target": "heartbeat_changelog_changed_16",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_changed_16"
     },
     {
       "relation": "contains",
@@ -1287,9 +1287,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_1_0_2_2026_04_16",
-      "target": "heartbeat_changelog_fixed",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_fixed"
     },
     {
       "relation": "contains",
@@ -1297,9 +1297,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_1_0_1_2026_04_10",
-      "target": "heartbeat_changelog_changed_25",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_changed_25"
     },
     {
       "relation": "contains",
@@ -1307,9 +1307,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_1_0_1_2026_04_10",
-      "target": "heartbeat_changelog_fixed_28",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_fixed_28"
     },
     {
       "relation": "contains",
@@ -1317,9 +1317,9 @@
       "source_file": "CHANGELOG.md",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_changelog_1_0_0_2026_03_15",
-      "target": "heartbeat_changelog_added",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_added"
     },
     {
       "relation": "contains",
@@ -1327,9 +1327,9 @@
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_md",
-      "target": "heartbeat_readme_aethon_heartbeat",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_aethon_heartbeat"
     },
     {
       "relation": "contains",
@@ -1337,9 +1337,9 @@
       "source_file": "README.md",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_aethon_heartbeat",
-      "target": "heartbeat_readme_what_breaks_without_this",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_what_breaks_without_this"
     },
     {
       "relation": "contains",
@@ -1347,9 +1347,9 @@
       "source_file": "README.md",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_aethon_heartbeat",
-      "target": "heartbeat_readme_usage",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_usage"
     },
     {
       "relation": "contains",
@@ -1357,9 +1357,9 @@
       "source_file": "README.md",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_aethon_heartbeat",
-      "target": "heartbeat_readme_api",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_api"
     },
     {
       "relation": "contains",
@@ -1367,9 +1367,9 @@
       "source_file": "README.md",
       "source_location": "L61",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_aethon_heartbeat",
-      "target": "heartbeat_readme_error_handling",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_error_handling"
     },
     {
       "relation": "contains",
@@ -1377,9 +1377,9 @@
       "source_file": "README.md",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_aethon_heartbeat",
-      "target": "heartbeat_readme_configuration",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_configuration"
     },
     {
       "relation": "contains",
@@ -1387,9 +1387,9 @@
       "source_file": "README.md",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_aethon_heartbeat",
-      "target": "heartbeat_readme_dependency_graph",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_dependency_graph"
     },
     {
       "relation": "contains",
@@ -1397,9 +1397,9 @@
       "source_file": "README.md",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_aethon_heartbeat",
-      "target": "heartbeat_readme_references",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_references"
     },
     {
       "relation": "contains",
@@ -1407,9 +1407,9 @@
       "source_file": "README.md",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_usage",
-      "target": "heartbeat_readme_codeblock_1",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_codeblock_1"
     },
     {
       "relation": "contains",
@@ -1417,9 +1417,9 @@
       "source_file": "README.md",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_api",
-      "target": "heartbeat_readme_heartbeatloop_methods",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_heartbeatloop_methods"
     },
     {
       "relation": "contains",
@@ -1427,9 +1427,9 @@
       "source_file": "README.md",
       "source_location": "L56",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_api",
-      "target": "heartbeat_readme_idempotency_contract",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_idempotency_contract"
     },
     {
       "relation": "contains",
@@ -1437,11 +1437,11 @@
       "source_file": "README.md",
       "source_location": "L79",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "heartbeat_readme_dependency_graph",
-      "target": "heartbeat_readme_codeblock_2",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_codeblock_2"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "d550c0870261e21744b8b29738dc1594159a68d2"
+  "built_at_commit": "3dc0757c8d4fef3edc7a81181da61aac37a6ba82"
 }
