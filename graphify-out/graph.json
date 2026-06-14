@@ -1,0 +1,1447 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L1",
+      "id": "tests_init_py",
+      "community": 11,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests/unit/__init__.py",
+      "source_location": "L1",
+      "id": "tests_unit_init_py",
+      "community": 12,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "test_heartbeat_loop.py",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L1",
+      "id": "tests_unit_test_heartbeat_loop_py",
+      "community": 4,
+      "norm_label": "test_heartbeat_loop.py"
+    },
+    {
+      "label": "_TrackingLoop",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L10",
+      "id": "unit_test_heartbeat_loop_trackingloop",
+      "community": 2,
+      "norm_label": "_trackingloop"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L13",
+      "id": "unit_test_heartbeat_loop_trackingloop_init",
+      "community": 2,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".fetch_items()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L19",
+      "id": "unit_test_heartbeat_loop_trackingloop_fetch_items",
+      "community": 2,
+      "norm_label": ".fetch_items()"
+    },
+    {
+      "label": ".is_done()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L22",
+      "id": "unit_test_heartbeat_loop_trackingloop_is_done",
+      "community": 2,
+      "norm_label": ".is_done()"
+    },
+    {
+      "label": ".take_action()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L25",
+      "id": "unit_test_heartbeat_loop_trackingloop_take_action",
+      "community": 2,
+      "norm_label": ".take_action()"
+    },
+    {
+      "label": ".on_error()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L28",
+      "id": "unit_test_heartbeat_loop_trackingloop_on_error",
+      "community": 2,
+      "norm_label": ".on_error()"
+    },
+    {
+      "label": "_ErrorLoop",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L32",
+      "id": "unit_test_heartbeat_loop_errorloop",
+      "community": 6,
+      "norm_label": "_errorloop"
+    },
+    {
+      "label": ".take_action()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L35",
+      "id": "unit_test_heartbeat_loop_errorloop_take_action",
+      "community": 6,
+      "norm_label": ".take_action()"
+    },
+    {
+      "label": "test_run_once_acts_on_undone_items()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L45",
+      "id": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items",
+      "community": 4,
+      "norm_label": "test_run_once_acts_on_undone_items()"
+    },
+    {
+      "label": "test_run_once_all_done_is_noop()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L55",
+      "id": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop",
+      "community": 4,
+      "norm_label": "test_run_once_all_done_is_noop()"
+    },
+    {
+      "label": "test_run_once_empty_items()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L63",
+      "id": "unit_test_heartbeat_loop_test_run_once_empty_items",
+      "community": 4,
+      "norm_label": "test_run_once_empty_items()"
+    },
+    {
+      "label": "test_run_once_error_counted_not_raised()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L72",
+      "id": "unit_test_heartbeat_loop_test_run_once_error_counted_not_raised",
+      "community": 6,
+      "norm_label": "test_run_once_error_counted_not_raised()"
+    },
+    {
+      "label": "test_run_once_error_continues_remaining_items()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L81",
+      "id": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items",
+      "community": 9,
+      "norm_label": "test_run_once_error_continues_remaining_items()"
+    },
+    {
+      "label": "test_run_once_sync_returns_result()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L111",
+      "id": "unit_test_heartbeat_loop_test_run_once_sync_returns_result",
+      "community": 4,
+      "norm_label": "test_run_once_sync_returns_result()"
+    },
+    {
+      "label": "test_heartbeat_result_defaults()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L124",
+      "id": "unit_test_heartbeat_loop_test_heartbeat_result_defaults",
+      "community": 8,
+      "norm_label": "test_heartbeat_result_defaults()"
+    },
+    {
+      "label": "test_heartbeat_result_fields()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L131",
+      "id": "unit_test_heartbeat_loop_test_heartbeat_result_fields",
+      "community": 8,
+      "norm_label": "test_heartbeat_result_fields()"
+    },
+    {
+      "label": "test_no_external_deps()",
+      "file_type": "code",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L143",
+      "id": "unit_test_heartbeat_loop_test_no_external_deps",
+      "community": 10,
+      "norm_label": "test_no_external_deps()"
+    },
+    {
+      "label": "HeartbeatLoop that tracks every call for assertion.",
+      "file_type": "rationale",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L11",
+      "id": "unit_test_heartbeat_loop_rationale_11",
+      "community": 2,
+      "norm_label": "heartbeatloop that tracks every call for assertion."
+    },
+    {
+      "label": "Loop whose take_action always raises.",
+      "file_type": "rationale",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L33",
+      "id": "unit_test_heartbeat_loop_rationale_33",
+      "community": 6,
+      "norm_label": "loop whose take_action always raises."
+    },
+    {
+      "label": "An error on one item must not block processing of subsequent items.",
+      "file_type": "rationale",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L82",
+      "id": "unit_test_heartbeat_loop_rationale_82",
+      "community": 9,
+      "norm_label": "an error on one item must not block processing of subsequent items."
+    },
+    {
+      "label": "HeartbeatLoop must import cleanly with zero third-party packages.",
+      "file_type": "rationale",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L144",
+      "id": "unit_test_heartbeat_loop_rationale_144",
+      "community": 10,
+      "norm_label": "heartbeatloop must import cleanly with zero third-party packages."
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/__init__.py",
+      "source_location": "L1",
+      "id": "src_aethon_init_py",
+      "community": 13,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/__init__.py",
+      "source_location": "L1",
+      "id": "src_aethon_heartbeat_init_py",
+      "community": 3,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "loop.py",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L1",
+      "id": "src_aethon_heartbeat_loop_py",
+      "community": 3,
+      "norm_label": "loop.py"
+    },
+    {
+      "label": "HeartbeatResult",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L13",
+      "id": "heartbeat_loop_heartbeatresult",
+      "community": 8,
+      "norm_label": "heartbeatresult"
+    },
+    {
+      "label": "HeartbeatLoop",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L24",
+      "id": "heartbeat_loop_heartbeatloop",
+      "community": 5,
+      "norm_label": "heartbeatloop"
+    },
+    {
+      "label": "ABC",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "abc",
+      "community": 5,
+      "norm_label": "abc"
+    },
+    {
+      "label": "fetch_items()",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L47",
+      "id": "heartbeat_loop_fetch_items",
+      "community": 3,
+      "norm_label": "fetch_items()"
+    },
+    {
+      "label": "is_done()",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L51",
+      "id": "heartbeat_loop_is_done",
+      "community": 3,
+      "norm_label": "is_done()"
+    },
+    {
+      "label": "take_action()",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L55",
+      "id": "heartbeat_loop_take_action",
+      "community": 3,
+      "norm_label": "take_action()"
+    },
+    {
+      "label": ".run_once()",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L58",
+      "id": "heartbeat_loop_heartbeatloop_run_once",
+      "community": 3,
+      "norm_label": ".run_once()"
+    },
+    {
+      "label": ".run_once_sync()",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L73",
+      "id": "heartbeat_loop_heartbeatloop_run_once_sync",
+      "community": 7,
+      "norm_label": ".run_once_sync()"
+    },
+    {
+      "label": ".run()",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L77",
+      "id": "heartbeat_loop_heartbeatloop_run",
+      "community": 7,
+      "norm_label": ".run()"
+    },
+    {
+      "label": ".on_error()",
+      "file_type": "code",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L83",
+      "id": "heartbeat_loop_heartbeatloop_on_error",
+      "community": 5,
+      "norm_label": ".on_error()"
+    },
+    {
+      "label": "Structured result from one heartbeat cycle.     schema: aethon/infra/schemas/hea",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L14",
+      "id": "heartbeat_loop_rationale_14",
+      "community": 8,
+      "norm_label": "structured result from one heartbeat cycle.     schema: aethon/infra/schemas/hea"
+    },
+    {
+      "label": "Periodic state reconciler for any stateful REST workflow (ADR-033).      Polls a",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L25",
+      "id": "heartbeat_loop_rationale_25",
+      "community": 5,
+      "norm_label": "periodic state reconciler for any stateful rest workflow (adr-033).      polls a"
+    },
+    {
+      "label": "Return the items that need state checking this cycle.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L48",
+      "id": "heartbeat_loop_rationale_48",
+      "community": 14,
+      "norm_label": "return the items that need state checking this cycle."
+    },
+    {
+      "label": "Return True if the expected transition has already occurred.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L52",
+      "id": "heartbeat_loop_rationale_52",
+      "community": 15,
+      "norm_label": "return true if the expected transition has already occurred."
+    },
+    {
+      "label": "Drive the item to its expected state.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L56",
+      "id": "heartbeat_loop_rationale_56",
+      "community": 16,
+      "norm_label": "drive the item to its expected state."
+    },
+    {
+      "label": "Execute one full reconciliation cycle.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L59",
+      "id": "heartbeat_loop_rationale_59",
+      "community": 3,
+      "norm_label": "execute one full reconciliation cycle."
+    },
+    {
+      "label": "Synchronous entry point for non-async callers (e.g. host scripts).",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L74",
+      "id": "heartbeat_loop_rationale_74",
+      "community": 7,
+      "norm_label": "synchronous entry point for non-async callers (e.g. host scripts)."
+    },
+    {
+      "label": "Run the heartbeat loop indefinitely at the given interval.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L78",
+      "id": "heartbeat_loop_rationale_78",
+      "community": 7,
+      "norm_label": "run the heartbeat loop indefinitely at the given interval."
+    },
+    {
+      "label": "Called when take_action raises. Override for structured logging.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L84",
+      "id": "heartbeat_loop_rationale_84",
+      "community": 5,
+      "norm_label": "called when take_action raises. override for structured logging."
+    },
+    {
+      "label": "CHANGELOG.md",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "id": "changelog_md",
+      "community": 1,
+      "norm_label": "changelog.md"
+    },
+    {
+      "label": "Changelog",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "id": "heartbeat_changelog_changelog",
+      "community": 1,
+      "norm_label": "changelog"
+    },
+    {
+      "label": "[1.0.3] - 2026-05-10",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L7",
+      "id": "heartbeat_changelog_1_0_3_2026_05_10",
+      "community": 1,
+      "norm_label": "[1.0.3] - 2026-05-10"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L9",
+      "id": "heartbeat_changelog_changed",
+      "community": 1,
+      "norm_label": "changed"
+    },
+    {
+      "label": "[1.0.2] - 2026-04-16",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L14",
+      "id": "heartbeat_changelog_1_0_2_2026_04_16",
+      "community": 1,
+      "norm_label": "[1.0.2] - 2026-04-16"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L16",
+      "id": "heartbeat_changelog_changed_16",
+      "community": 1,
+      "norm_label": "changed"
+    },
+    {
+      "label": "Fixed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L20",
+      "id": "heartbeat_changelog_fixed",
+      "community": 1,
+      "norm_label": "fixed"
+    },
+    {
+      "label": "[1.0.1] - 2026-04-10",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L23",
+      "id": "heartbeat_changelog_1_0_1_2026_04_10",
+      "community": 1,
+      "norm_label": "[1.0.1] - 2026-04-10"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L25",
+      "id": "heartbeat_changelog_changed_25",
+      "community": 1,
+      "norm_label": "changed"
+    },
+    {
+      "label": "Fixed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L28",
+      "id": "heartbeat_changelog_fixed_28",
+      "community": 1,
+      "norm_label": "fixed"
+    },
+    {
+      "label": "[1.0.0] - 2026-03-15",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L32",
+      "id": "heartbeat_changelog_1_0_0_2026_03_15",
+      "community": 1,
+      "norm_label": "[1.0.0] - 2026-03-15"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L34",
+      "id": "heartbeat_changelog_added",
+      "community": 1,
+      "norm_label": "added"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 0,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "aethon-heartbeat",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "heartbeat_readme_aethon_heartbeat",
+      "community": 0,
+      "norm_label": "aethon-heartbeat"
+    },
+    {
+      "label": "What breaks without this?",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "id": "heartbeat_readme_what_breaks_without_this",
+      "community": 0,
+      "norm_label": "what breaks without this?"
+    },
+    {
+      "label": "Usage",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "id": "heartbeat_readme_usage",
+      "community": 0,
+      "norm_label": "usage"
+    },
+    {
+      "label": "code:python (from aethon.heartbeat import HeartbeatLoop, HeartbeatResult)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "id": "heartbeat_readme_codeblock_1",
+      "community": 0,
+      "norm_label": "code:python (from aethon.heartbeat import heartbeatloop, heartbeatresult)"
+    },
+    {
+      "label": "API",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L37",
+      "id": "heartbeat_readme_api",
+      "community": 0,
+      "norm_label": "api"
+    },
+    {
+      "label": "HeartbeatLoop methods",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L44",
+      "id": "heartbeat_readme_heartbeatloop_methods",
+      "community": 0,
+      "norm_label": "heartbeatloop methods"
+    },
+    {
+      "label": "Idempotency contract",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L56",
+      "id": "heartbeat_readme_idempotency_contract",
+      "community": 0,
+      "norm_label": "idempotency contract"
+    },
+    {
+      "label": "Error handling",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L61",
+      "id": "heartbeat_readme_error_handling",
+      "community": 0,
+      "norm_label": "error handling"
+    },
+    {
+      "label": "Configuration",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L69",
+      "id": "heartbeat_readme_configuration",
+      "community": 0,
+      "norm_label": "configuration"
+    },
+    {
+      "label": "Dependency graph",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L77",
+      "id": "heartbeat_readme_dependency_graph",
+      "community": 0,
+      "norm_label": "dependency graph"
+    },
+    {
+      "label": "code:mermaid (graph TD)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L79",
+      "id": "heartbeat_readme_codeblock_2",
+      "community": 0,
+      "norm_label": "code:mermaid (graph td)"
+    },
+    {
+      "label": "References",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L86",
+      "id": "heartbeat_readme_references",
+      "community": 0,
+      "norm_label": "references"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_trackingloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_errorloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_run_once_empty_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_run_once_error_counted_not_raised",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_run_once_sync_returns_result",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_heartbeat_result_defaults",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_heartbeat_result_fields",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "tests_unit_test_heartbeat_loop_py",
+      "target": "unit_test_heartbeat_loop_test_no_external_deps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_trackingloop",
+      "target": "unit_test_heartbeat_loop_trackingloop_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_trackingloop",
+      "target": "unit_test_heartbeat_loop_trackingloop_fetch_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_trackingloop",
+      "target": "unit_test_heartbeat_loop_trackingloop_is_done",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_trackingloop",
+      "target": "unit_test_heartbeat_loop_trackingloop_take_action",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_trackingloop",
+      "target": "unit_test_heartbeat_loop_trackingloop_on_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_errorloop",
+      "target": "unit_test_heartbeat_loop_trackingloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items",
+      "target": "unit_test_heartbeat_loop_trackingloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop",
+      "target": "unit_test_heartbeat_loop_trackingloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_test_run_once_empty_items",
+      "target": "unit_test_heartbeat_loop_trackingloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_test_run_once_sync_returns_result",
+      "target": "unit_test_heartbeat_loop_trackingloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_rationale_11",
+      "target": "unit_test_heartbeat_loop_trackingloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_errorloop",
+      "target": "unit_test_heartbeat_loop_errorloop_take_action",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_test_run_once_error_counted_not_raised",
+      "target": "unit_test_heartbeat_loop_errorloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_rationale_33",
+      "target": "unit_test_heartbeat_loop_errorloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_rationale_82",
+      "target": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_test_heartbeat_result_defaults",
+      "target": "heartbeat_loop_heartbeatresult"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L132",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_test_heartbeat_result_fields",
+      "target": "heartbeat_loop_heartbeatresult"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/unit/test_heartbeat_loop.py",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "unit_test_heartbeat_loop_rationale_144",
+      "target": "unit_test_heartbeat_loop_test_no_external_deps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_aethon_heartbeat_init_py",
+      "target": "src_aethon_heartbeat_loop_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_aethon_heartbeat_loop_py",
+      "target": "abc",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_aethon_heartbeat_loop_py",
+      "target": "heartbeat_loop_heartbeatresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "src_aethon_heartbeat_loop_py",
+      "target": "heartbeat_loop_heartbeatloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "src_aethon_heartbeat_loop_py",
+      "target": "heartbeat_loop_fetch_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "src_aethon_heartbeat_loop_py",
+      "target": "heartbeat_loop_is_done",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "src_aethon_heartbeat_loop_py",
+      "target": "heartbeat_loop_take_action",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop_run_once",
+      "target": "heartbeat_loop_heartbeatresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "heartbeat_loop_rationale_14",
+      "target": "heartbeat_loop_heartbeatresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop",
+      "target": "abc",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop",
+      "target": "heartbeat_loop_heartbeatloop_run_once",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop",
+      "target": "heartbeat_loop_heartbeatloop_run_once_sync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop",
+      "target": "heartbeat_loop_heartbeatloop_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop",
+      "target": "heartbeat_loop_heartbeatloop_on_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "heartbeat_loop_rationale_25",
+      "target": "heartbeat_loop_heartbeatloop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop_run_once",
+      "target": "heartbeat_loop_fetch_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop_run_once",
+      "target": "heartbeat_loop_is_done",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop_run_once",
+      "target": "heartbeat_loop_take_action",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop_run_once",
+      "target": "heartbeat_loop_heartbeatloop_on_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop_run_once_sync",
+      "target": "heartbeat_loop_heartbeatloop_run_once",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop_run",
+      "target": "heartbeat_loop_heartbeatloop_run_once",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "heartbeat_loop_rationale_59",
+      "target": "heartbeat_loop_heartbeatloop_run_once",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "heartbeat_loop_heartbeatloop_run_once_sync",
+      "target": "heartbeat_loop_heartbeatloop_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "heartbeat_loop_rationale_74",
+      "target": "heartbeat_loop_heartbeatloop_run_once_sync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "heartbeat_loop_rationale_78",
+      "target": "heartbeat_loop_heartbeatloop_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/heartbeat/loop.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "heartbeat_loop_rationale_84",
+      "target": "heartbeat_loop_heartbeatloop_on_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "changelog_md",
+      "target": "heartbeat_changelog_changelog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_changelog",
+      "target": "heartbeat_changelog_1_0_3_2026_05_10",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_changelog",
+      "target": "heartbeat_changelog_1_0_2_2026_04_16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_changelog",
+      "target": "heartbeat_changelog_1_0_1_2026_04_10",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_changelog",
+      "target": "heartbeat_changelog_1_0_0_2026_03_15",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_1_0_3_2026_05_10",
+      "target": "heartbeat_changelog_changed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_1_0_2_2026_04_16",
+      "target": "heartbeat_changelog_changed_16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_1_0_2_2026_04_16",
+      "target": "heartbeat_changelog_fixed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_1_0_1_2026_04_10",
+      "target": "heartbeat_changelog_changed_25",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_1_0_1_2026_04_10",
+      "target": "heartbeat_changelog_fixed_28",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "heartbeat_changelog_1_0_0_2026_03_15",
+      "target": "heartbeat_changelog_added",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "heartbeat_readme_aethon_heartbeat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "heartbeat_readme_aethon_heartbeat",
+      "target": "heartbeat_readme_what_breaks_without_this",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "heartbeat_readme_aethon_heartbeat",
+      "target": "heartbeat_readme_usage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "heartbeat_readme_aethon_heartbeat",
+      "target": "heartbeat_readme_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "heartbeat_readme_aethon_heartbeat",
+      "target": "heartbeat_readme_error_handling",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "heartbeat_readme_aethon_heartbeat",
+      "target": "heartbeat_readme_configuration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "heartbeat_readme_aethon_heartbeat",
+      "target": "heartbeat_readme_dependency_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "heartbeat_readme_aethon_heartbeat",
+      "target": "heartbeat_readme_references",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "heartbeat_readme_usage",
+      "target": "heartbeat_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "heartbeat_readme_api",
+      "target": "heartbeat_readme_heartbeatloop_methods",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "heartbeat_readme_api",
+      "target": "heartbeat_readme_idempotency_contract",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "heartbeat_readme_dependency_graph",
+      "target": "heartbeat_readme_codeblock_2",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "d550c0870261e21744b8b29738dc1594159a68d2"
+}
