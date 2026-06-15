@@ -27,7 +27,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_heartbeat_loop.py"
     },
     {
@@ -108,7 +108,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L45",
       "id": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_run_once_acts_on_undone_items()"
     },
     {
@@ -117,7 +117,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L55",
       "id": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_run_once_all_done_is_noop()"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L63",
       "id": "unit_test_heartbeat_loop_test_run_once_empty_items",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_run_once_empty_items()"
     },
     {
@@ -153,7 +153,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L111",
       "id": "unit_test_heartbeat_loop_test_run_once_sync_returns_result",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_run_once_sync_returns_result()"
     },
     {
@@ -162,7 +162,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L124",
       "id": "unit_test_heartbeat_loop_test_heartbeat_result_defaults",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_heartbeat_result_defaults()"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L131",
       "id": "unit_test_heartbeat_loop_test_heartbeat_result_fields",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_heartbeat_result_fields()"
     },
     {
@@ -234,7 +234,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/__init__.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_init_py",
-      "community": 2,
+      "community": 3,
       "norm_label": "__init__.py"
     },
     {
@@ -243,7 +243,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py",
-      "community": 2,
+      "community": 3,
       "norm_label": "loop.py"
     },
     {
@@ -252,7 +252,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L13",
       "id": "heartbeat_loop_heartbeatresult",
-      "community": 2,
+      "community": 3,
       "norm_label": "heartbeatresult"
     },
     {
@@ -261,7 +261,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L24",
       "id": "heartbeat_loop_heartbeatloop",
-      "community": 5,
+      "community": 6,
       "norm_label": "heartbeatloop"
     },
     {
@@ -270,7 +270,7 @@
       "source_file": "",
       "source_location": "",
       "id": "abc",
-      "community": 2,
+      "community": 6,
       "norm_label": "abc"
     },
     {
@@ -279,7 +279,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L47",
       "id": "heartbeat_loop_fetch_items",
-      "community": 6,
+      "community": 3,
       "norm_label": "fetch_items()"
     },
     {
@@ -288,7 +288,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L51",
       "id": "heartbeat_loop_is_done",
-      "community": 2,
+      "community": 3,
       "norm_label": "is_done()"
     },
     {
@@ -297,7 +297,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L55",
       "id": "heartbeat_loop_take_action",
-      "community": 2,
+      "community": 5,
       "norm_label": "take_action()"
     },
     {
@@ -306,7 +306,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L58",
       "id": "heartbeat_loop_heartbeatloop_run_once",
-      "community": 6,
+      "community": 5,
       "norm_label": ".run_once()"
     },
     {
@@ -342,7 +342,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L14",
       "id": "heartbeat_loop_rationale_14",
-      "community": 2,
+      "community": 3,
       "norm_label": "structured result from one heartbeat cycle.     schema: aethon/infra/schemas/hea"
     },
     {
@@ -351,7 +351,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L25",
       "id": "heartbeat_loop_rationale_25",
-      "community": 5,
+      "community": 6,
       "norm_label": "periodic state reconciler for any stateful rest workflow (adr-033).      polls a"
     },
     {
@@ -387,7 +387,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L59",
       "id": "heartbeat_loop_rationale_59",
-      "community": 6,
+      "community": 5,
       "norm_label": "execute one full reconciliation cycle."
     },
     {
@@ -665,7 +665,7 @@
       "file_type": "code",
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L1",
-      "community": 3,
+      "community": 2,
       "norm_label": "test_heartbeat_loop.py",
       "id": "tests_unit_test_heartbeat_loop_py"
     },
@@ -683,7 +683,7 @@
       "file_type": "code",
       "source_file": "src/aethon/heartbeat/__init__.py",
       "source_location": "L1",
-      "community": 2,
+      "community": 3,
       "norm_label": "__init__.py",
       "id": "src_aethon_heartbeat_init_py"
     },
@@ -692,7 +692,7 @@
       "file_type": "code",
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L1",
-      "community": 2,
+      "community": 3,
       "norm_label": "loop.py",
       "id": "src_aethon_heartbeat_loop_py"
     },
@@ -722,9 +722,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_trackingloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_trackingloop"
     },
     {
       "relation": "contains",
@@ -732,9 +732,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_errorloop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_errorloop"
     },
     {
       "relation": "contains",
@@ -742,9 +742,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_acts_on_undone_items"
     },
     {
       "relation": "contains",
@@ -752,9 +752,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_all_done_is_noop"
     },
     {
       "relation": "contains",
@@ -762,9 +762,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_empty_items",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_empty_items"
     },
     {
       "relation": "contains",
@@ -772,9 +772,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_error_counted_not_raised",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_error_counted_not_raised"
     },
     {
       "relation": "contains",
@@ -782,9 +782,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L81",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items"
     },
     {
       "relation": "contains",
@@ -792,9 +792,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_run_once_sync_returns_result",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_run_once_sync_returns_result"
     },
     {
       "relation": "contains",
@@ -802,9 +802,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L124",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_heartbeat_result_defaults",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_heartbeat_result_defaults"
     },
     {
       "relation": "contains",
@@ -812,9 +812,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L131",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_heartbeat_result_fields",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_heartbeat_result_fields"
     },
     {
       "relation": "contains",
@@ -822,9 +822,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L143",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_tests_unit_test_heartbeat_loop_py",
-      "target": "unit_test_heartbeat_loop_test_no_external_deps",
-      "confidence_score": 1.0
+      "target": "unit_test_heartbeat_loop_test_no_external_deps"
     },
     {
       "relation": "method",
@@ -1130,9 +1130,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/__init__.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_init_py",
-      "target": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py",
-      "confidence_score": 1.0
+      "target": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py"
     },
     {
       "relation": "imports_from",
@@ -1141,9 +1141,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py",
-      "target": "abc",
-      "confidence_score": 1.0
+      "target": "abc"
     },
     {
       "relation": "contains",
@@ -1151,9 +1151,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_heartbeatresult",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatresult"
     },
     {
       "relation": "contains",
@@ -1161,9 +1161,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_heartbeatloop",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_heartbeatloop"
     },
     {
       "relation": "contains",
@@ -1171,9 +1171,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_fetch_items",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_fetch_items"
     },
     {
       "relation": "contains",
@@ -1181,9 +1181,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_is_done",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_is_done"
     },
     {
       "relation": "contains",
@@ -1191,9 +1191,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/src/aethon/heartbeat/loop.py",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_src_aethon_heartbeat_loop_py",
-      "target": "heartbeat_loop_take_action",
-      "confidence_score": 1.0
+      "target": "heartbeat_loop_take_action"
     },
     {
       "relation": "calls",
@@ -1460,9 +1460,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_changelog_md",
-      "target": "heartbeat_changelog_changelog",
-      "confidence_score": 1.0
+      "target": "heartbeat_changelog_changelog"
     },
     {
       "relation": "contains",
@@ -1580,9 +1580,9 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "users_concrain_aethon_infra_api_heartbeat_readme_md",
-      "target": "heartbeat_readme_aethon_heartbeat",
-      "confidence_score": 1.0
+      "target": "heartbeat_readme_aethon_heartbeat"
     },
     {
       "relation": "contains",

@@ -58,20 +58,20 @@ Cohesion: 0.15
 Nodes (11): [1.0.0] - 2026-03-15, [1.0.1] - 2026-04-10, [1.0.2] - 2026-04-16, [1.0.3] - 2026-05-10, Added, Changed, Changed, Changed (+3 more)
 
 ### Community 2 - "Community 2"
-Cohesion: 0.31
-Nodes (5): ABC, HeartbeatResult, is_done(), Structured result from one heartbeat cycle.     schema: aethon/infra/schemas/hea, take_action()
-
-### Community 3 - "Community 3"
 Cohesion: 0.43
 Nodes (6): test_heartbeat_result_defaults(), test_heartbeat_result_fields(), test_run_once_acts_on_undone_items(), test_run_once_all_done_is_noop(), test_run_once_empty_items(), test_run_once_sync_returns_result()
 
+### Community 3 - "Community 3"
+Cohesion: 0.32
+Nodes (4): fetch_items(), HeartbeatResult, is_done(), Structured result from one heartbeat cycle.     schema: aethon/infra/schemas/hea
+
 ### Community 5 - "Community 5"
-Cohesion: 0.4
-Nodes (4): HeartbeatLoop, Periodic state reconciler for any stateful REST workflow (ADR-033).      Polls a, Synchronous entry point for non-async callers (e.g. host scripts)., Run the heartbeat loop indefinitely at the given interval.
+Cohesion: 0.33
+Nodes (4): Execute one full reconciliation cycle., Synchronous entry point for non-async callers (e.g. host scripts)., Run the heartbeat loop indefinitely at the given interval., take_action()
 
 ### Community 6 - "Community 6"
 Cohesion: 0.4
-Nodes (3): fetch_items(), Execute one full reconciliation cycle., Called when take_action raises. Override for structured logging.
+Nodes (4): ABC, HeartbeatLoop, Periodic state reconciler for any stateful REST workflow (ADR-033).      Polls a, Called when take_action raises. Override for structured logging.
 
 ### Community 7 - "Community 7"
 Cohesion: 0.5
@@ -85,11 +85,11 @@ Nodes (3): _ErrorLoop, Loop whose take_action always raises., test_run_once_erro
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `HeartbeatResult` connect `Community 2` to `Community 3`, `Community 6`?**
+- **Why does `HeartbeatResult` connect `Community 3` to `Community 2`, `Community 5`?**
   _High betweenness centrality (0.152) - this node is a cross-community bridge._
-- **Why does `_TrackingLoop` connect `Community 4` to `Community 3`, `Community 7`?**
+- **Why does `_TrackingLoop` connect `Community 4` to `Community 2`, `Community 7`?**
   _High betweenness centrality (0.079) - this node is a cross-community bridge._
-- **Why does `test_heartbeat_result_defaults()` connect `Community 3` to `Community 2`?**
+- **Why does `test_heartbeat_result_defaults()` connect `Community 2` to `Community 3`?**
   _High betweenness centrality (0.070) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `HeartbeatResult` (e.g. with `test_heartbeat_result_defaults()` and `test_heartbeat_result_fields()`) actually correct?**
   _`HeartbeatResult` has 2 INFERRED edges - model-reasoned connections that need verification._
