@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3dc0757c`
+- Built from commit: `56d1929c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -74,7 +74,7 @@ Nodes (4): ABC, HeartbeatLoop, Periodic state reconciler for any stateful REST w
 Cohesion: 0.5
 Nodes (3): _ErrorLoop, Loop whose take_action always raises., test_run_once_error_counted_not_raised()
 
-### Community 8 - "Community 8"
+### Community 7 - "Community 7"
 Cohesion: 0.5
 Nodes (4): HeartbeatResult, Structured result from one heartbeat cycle.     schema: aethon/infra/schemas/hea, test_heartbeat_result_defaults(), test_heartbeat_result_fields()
 
@@ -86,11 +86,11 @@ Nodes (4): HeartbeatResult, Structured result from one heartbeat cycle.     sche
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `HeartbeatResult` connect `Community 8` to `Community 3`?**
+- **Why does `HeartbeatResult` connect `Community 7` to `Community 3`?**
   _High betweenness centrality (0.162) - this node is a cross-community bridge._
 - **Why does `_TrackingLoop` connect `Community 2` to `Community 4`, `Community 6`?**
   _High betweenness centrality (0.092) - this node is a cross-community bridge._
-- **Why does `test_heartbeat_result_defaults()` connect `Community 8` to `Community 4`?**
+- **Why does `test_heartbeat_result_defaults()` connect `Community 7` to `Community 4`?**
   _High betweenness centrality (0.075) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `HeartbeatResult` (e.g. with `test_heartbeat_result_defaults()` and `test_heartbeat_result_fields()`) actually correct?**
   _`HeartbeatResult` has 2 INFERRED edges - model-reasoned connections that need verification._

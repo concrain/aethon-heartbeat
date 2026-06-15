@@ -162,7 +162,7 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L124",
       "id": "unit_test_heartbeat_loop_test_heartbeat_result_defaults",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_heartbeat_result_defaults()"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "tests/unit/test_heartbeat_loop.py",
       "source_location": "L131",
       "id": "unit_test_heartbeat_loop_test_heartbeat_result_fields",
-      "community": 8,
+      "community": 7,
       "norm_label": "test_heartbeat_result_fields()"
     },
     {
@@ -252,7 +252,7 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L13",
       "id": "heartbeat_loop_heartbeatresult",
-      "community": 8,
+      "community": 7,
       "norm_label": "heartbeatresult"
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L73",
       "id": "heartbeat_loop_heartbeatloop_run_once_sync",
-      "community": 7,
+      "community": 8,
       "norm_label": ".run_once_sync()"
     },
     {
@@ -324,7 +324,7 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L77",
       "id": "heartbeat_loop_heartbeatloop_run",
-      "community": 7,
+      "community": 8,
       "norm_label": ".run()"
     },
     {
@@ -342,7 +342,7 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L14",
       "id": "heartbeat_loop_rationale_14",
-      "community": 8,
+      "community": 7,
       "norm_label": "structured result from one heartbeat cycle.     schema: aethon/infra/schemas/hea"
     },
     {
@@ -396,7 +396,7 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L74",
       "id": "heartbeat_loop_rationale_74",
-      "community": 7,
+      "community": 8,
       "norm_label": "synchronous entry point for non-async callers (e.g. host scripts)."
     },
     {
@@ -405,7 +405,7 @@
       "source_file": "src/aethon/heartbeat/loop.py",
       "source_location": "L78",
       "id": "heartbeat_loop_rationale_78",
-      "community": 7,
+      "community": 8,
       "norm_label": "run the heartbeat loop indefinitely at the given interval."
     },
     {
@@ -1443,5 +1443,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "3dc0757c8d4fef3edc7a81181da61aac37a6ba82"
+  "built_at_commit": "56d1929c6023d490ee90bd1441ded44279259521"
 }
