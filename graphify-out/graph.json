@@ -144,7 +144,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L81",
       "id": "unit_test_heartbeat_loop_test_run_once_error_continues_remaining_items",
-      "community": 9,
+      "community": 8,
       "norm_label": "test_run_once_error_continues_remaining_items()"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L143",
       "id": "unit_test_heartbeat_loop_test_no_external_deps",
-      "community": 8,
+      "community": 9,
       "norm_label": "test_no_external_deps()"
     },
     {
@@ -207,7 +207,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L82",
       "id": "unit_test_heartbeat_loop_rationale_82",
-      "community": 9,
+      "community": 8,
       "norm_label": "an error on one item must not block processing of subsequent items."
     },
     {
@@ -216,7 +216,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/heartbeat/tests/unit/test_heartbeat_loop.py",
       "source_location": "L144",
       "id": "unit_test_heartbeat_loop_rationale_144",
-      "community": 8,
+      "community": 9,
       "norm_label": "heartbeatloop must import cleanly with zero third-party packages."
     },
     {
@@ -1717,5 +1717,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "dd7893f9b6d779046861d7cf3ce62a210d0765f3"
+  "built_at_commit": "34d527e3523bb9e72797f27a3c0cb702dff86baa"
 }
