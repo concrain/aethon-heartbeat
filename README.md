@@ -1,3 +1,11 @@
+---
+module: infra/sidecar/heartbeat
+type: library
+owner: god-node
+depends: [infra/sidecar/redis]
+consumers: [infra/sidecar/chassis]
+---
+
 # aethon-heartbeat
 
 Periodic state reconciler for stateful REST workflows (ADR-033).
