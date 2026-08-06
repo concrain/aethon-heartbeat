@@ -15,6 +15,19 @@ Periodic state reconciler for stateful REST workflows (ADR-033).
 
 When a webhook is down, a message is lost, or a state transition is missed, the pipeline stalls silently. The heartbeat loop detects these gaps by periodically polling items and driving each to its expected state. It complements the circuit breaker: the circuit breaker handles individual call failures; the heartbeat handles missed events.
 
+---
+
+## Install
+
+```toml
+# pyproject.toml
+dependencies = ["aethon-heartbeat>=1.0.0"]
+```
+
+Source: `registry.gitlab.com/concrain-system/aethon/infra/sidecar/heartbeat`
+
+---
+
 ## Usage
 
 ```python
@@ -43,11 +56,36 @@ print(f"Checked {result.items_checked}, acted on {result.actions_taken}")
 await hb.run(interval_seconds=30)
 ```
 
+---
+
+## How it works
+
+```mermaid
+graph TD
+    subgraph "HeartbeatLoop.run_once()"
+        A[fetch_items] --> B{for each item}
+        B --> C{is_done?}
+        C -->|yes| B
+        C -->|no| D[take_action]
+        D -->|success| E[actions_taken += 1]
+        D -->|raises| F[errors += 1 / on_error]
+        E --> B
+        F --> B
+        B -->|all processed| G[return HeartbeatResult]
+    end
+
+    H[aethon-chassis] -->|re-exports| I[aethon-heartbeat]
+    I -->|zero deps| J[stdlib only]
+    K[service consumers] -->|via chassis| H
+```
+
+---
+
 ## API
 
 | Symbol | Type | Description |
 |--------|------|-------------|
-| `HeartbeatLoop[T]` | ABC, Generic | Abstract base — subclass and implement `fetch_items`, `is_done`, `take_action` |
+| `HeartbeatLoop[T]` | ABC, Generic | Abstract base -- subclass and implement `fetch_items`, `is_done`, `take_action` |
 | `HeartbeatResult` | dataclass | Structured result: `items_checked`, `actions_taken`, `errors` |
 
 ### HeartbeatLoop methods
@@ -67,13 +105,17 @@ await hb.run(interval_seconds=30)
 - `is_done()` MUST return `True` when the action has already been taken.
 - `take_action()` SHOULD be safe to call even if a concurrent action completed between the `is_done()` check and the `take_action()` call.
 
+---
+
 ## Error handling
 
 | Scenario | Behavior |
 |----------|----------|
 | `take_action()` raises | Error counted in `HeartbeatResult.errors`, processing continues |
 | `on_error()` override | Called with `(item, exception)` for structured logging |
-| All items done | `run_once()` returns `HeartbeatResult(actions_taken=0)` — no-op |
+| All items done | `run_once()` returns `HeartbeatResult(actions_taken=0)` -- no-op |
+
+---
 
 ## Configuration
 
@@ -83,14 +125,17 @@ await hb.run(interval_seconds=30)
 | Python version | `==3.13.*` |
 | Package version | See `pyproject.toml` |
 
-## Dependency graph
+---
 
-```mermaid
-graph TD
-    A[aethon-heartbeat] -->|zero deps| B[stdlib only]
-    C[aethon-chassis] -->|re-exports| A
-    D[service consumers] -->|via chassis| C
-```
+## Dependencies
+
+All PyPI deps in `pixi.toml` are pinned to `==<exact>` versions sourced from `pixi.lock`.
+Version bumps are explicit MRs -- never silent upgrades.
+To re-pin after a `pixi update`: run `brain/scripts/pin-pixi-deps.sh --apply`.
+
+Runtime: none (zero-dependency -- stdlib only).
+
+---
 
 ## References
 
