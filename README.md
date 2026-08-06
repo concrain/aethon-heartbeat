@@ -2,8 +2,9 @@
 module: infra/sidecar/heartbeat
 type: library
 owner: god-node
-depends: [infra/sidecar/redis]
+depends: []
 consumers: [infra/sidecar/chassis]
+last-verified: 2026-08-06
 ---
 
 # aethon-heartbeat
