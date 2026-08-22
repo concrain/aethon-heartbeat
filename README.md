@@ -3,7 +3,7 @@ module: infra/sidecar/heartbeat
 type: library
 owner: god-node
 depends: []
-consumers: [infra/sidecar/chassis]
+consumers: [infra/sidecar/chassis, infra/sidecar/deadlock]
 related: [brain:rule:test-coverage-gates, brain:arch:distributed-patterns]
 last-verified: 2026-08-06
 ---
