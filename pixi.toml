@@ -10,7 +10,7 @@ python = "3.13.*"
 aethon-heartbeat = { path = ".", editable = true }
 
 [tasks]
-test = "pytest tests/ -v --cov=aethon.heartbeat --cov-report=term-missing --cov-fail-under=90"
+test = "pytest tests/ -v --cov=aethon.heartbeat --cov-report=term-missing --cov-report=json --cov-fail-under=90"
 lint = "ruff check src tests"
 typecheck = "pyright src"
 
