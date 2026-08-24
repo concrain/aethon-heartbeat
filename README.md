@@ -5,7 +5,7 @@ owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis, infra/sidecar/deadlock]
 related: [brain:rule:test-coverage-gates, brain:arch:distributed-patterns]
-last-verified: 2026-08-06
+last-verified: 2026-08-24T06:25:19Z
 ---
 
 # aethon-heartbeat
@@ -144,4 +144,4 @@ Runtime: none (zero-dependency -- stdlib only).
 - `graphify-out/GRAPH_REPORT.md` for the real dependency graph
 
 
-Last verified: 2026-08-08
+Last verified: 2026-08-24
