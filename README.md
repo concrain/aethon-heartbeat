@@ -25,7 +25,7 @@ When a webhook is down, a message is lost, or a state transition is missed, the 
 dependencies = ["aethon-heartbeat>=1.0.0"]
 ```
 
-Source: `registry.gitlab.com/concrain-system/aethon/infra/sidecar/heartbeat`
+Source: https://github.com/concrain/aethon-heartbeat
 
 ---
 
@@ -145,3 +145,7 @@ Runtime: none (zero-dependency -- stdlib only).
 
 
 Last verified: 2026-08-24
+
+## License
+
+MIT. See [LICENSE](LICENSE).

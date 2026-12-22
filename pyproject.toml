@@ -3,6 +3,7 @@ requires = ["setuptools>=65.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = "MIT"
 name = "aethon-heartbeat"
 version = "1.0.4"
 description = "Aethon heartbeat — HeartbeatLoop ABC, zero-dependency state reconciler (ADR-033)"
